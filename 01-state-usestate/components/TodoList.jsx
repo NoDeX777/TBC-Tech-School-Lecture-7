@@ -13,12 +13,11 @@ export default function TodoList() {
     { id: 2, text: 'დავალების პრაქტიკული შესრულება', completed: false },
   ]);
   const [inputText, setInputText] = useState('');
-
   // დამატება
   const addTask = (e) => {
     e.preventDefault();
     if (!inputText.trim()) return;
-
+    alert(Date.now())
     const newTask = {
       id: Date.now(),
       text: inputText.trim(),
@@ -78,8 +77,8 @@ export default function TodoList() {
             <div
               key={task.id}
               className={`flex items-center justify-between p-2.5 rounded-lg border text-sm transition ${task.completed
-                  ? 'bg-slate-50 border-slate-200 text-slate-400 line-through'
-                  : 'bg-white border-slate-200 text-slate-700 hover:border-blue-200'
+                ? 'bg-slate-50 border-slate-200 text-slate-400 line-through'
+                : 'bg-white border-slate-200 text-slate-700 hover:border-blue-200'
                 }`}
             >
               <div

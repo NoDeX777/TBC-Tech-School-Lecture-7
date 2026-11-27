@@ -9,7 +9,6 @@ import React, { useState } from 'react';
 export default function ToggleTheme() {
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [isVisible, setIsVisible] = useState(true);
-  const [name, setName] = useState("Nodar")
   return (
     <div className="bg-white rounded-2xl shadow-md p-6 border border-slate-100 flex flex-col justify-between">
       <div>
@@ -21,8 +20,8 @@ export default function ToggleTheme() {
         {/* თემის გადამრთველი ბარათი */}
         <div
           className={`p-5 rounded-xl border transition-all duration-300 ${isDarkMode
-              ? 'bg-slate-900 border-slate-700 text-white'
-              : 'bg-amber-50/60 border-amber-200 text-slate-800'
+            ? 'bg-slate-900 border-slate-700 text-white'
+            : 'bg-amber-50/60 border-amber-200 text-slate-800'
             }`}
         >
           <div className="flex items-center justify-between mb-3">
@@ -32,8 +31,8 @@ export default function ToggleTheme() {
             <button
               onClick={() => setIsDarkMode((prev) => !prev)}
               className={`px-4 py-1.5 rounded-lg text-xs font-bold transition shadow-sm ${isDarkMode
-                  ? 'bg-amber-400 text-slate-950 hover:bg-amber-300'
-                  : 'bg-slate-900 text-white hover:bg-slate-800'
+                ? 'bg-amber-400 text-slate-950 hover:bg-amber-300'
+                : 'bg-slate-900 text-white hover:bg-slate-800'
                 }`}
             >
               რეჟიმის შეცვლა

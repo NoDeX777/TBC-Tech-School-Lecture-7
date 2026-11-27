@@ -66,11 +66,10 @@ export default function Timer() {
 
       <button
         onClick={() => setShowTimer((prev) => !prev)}
-        className={`w-full py-2.5 rounded-xl text-xs font-bold transition shadow-sm ${
-          showTimer
-            ? 'bg-rose-500 hover:bg-rose-600 text-white'
-            : 'bg-emerald-600 hover:bg-emerald-700 text-white'
-        }`}
+        className={`w-full py-2.5 rounded-xl text-xs font-bold transition shadow-sm ${showTimer
+          ? 'bg-rose-500 hover:bg-rose-600 text-white'
+          : 'bg-emerald-600 hover:bg-emerald-700 text-white'
+          }`}
       >
         {showTimer ? 'ტაიმერის კომპონენტის წაშლა (Unmount)' : 'ტაიმერის კომპონენტის ჩატვირთვა (Mount)'}
       </button>

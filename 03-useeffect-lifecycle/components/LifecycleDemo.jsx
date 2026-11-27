@@ -30,6 +30,11 @@ export default function LifecycleDemo() {
       addLog(`🟡 Update: count შეიცვალა -> ${count}`);
     }
   }, [count]);
+  useEffect(() => {
+    if (text.length != 0) {
+      addLog("text შეიცვალა")
+    }
+  }, [text])
 
   return (
     <div className="bg-white rounded-2xl shadow-md p-6 border border-slate-100">
